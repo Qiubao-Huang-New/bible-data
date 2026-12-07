@@ -1,5 +1,5 @@
 //data/bible.js
-module.exports={
+{
   "创世记": {
     "第1章": [
       "1 起初神创造天地。",
